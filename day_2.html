@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 2 of getting better in frontend</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+        }
+        body {
+            background: #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: "Roboto", sans-serif;
+        }
+        
+        .d2-card {
+          background: #fff;
+          border-radius: 16px;
+          padding: 30px;
+          padding-bottom: 32px;
+          width: 275px;
+        }
+        .d2-card h2 {
+          font-family: "Poppins";
+          font-size: 16px;
+          line-height: 20px;
+          font-weight: 700;
+          color: #414D55;
+          margin-bottom: 20px;
+        }
+        .d2-progress-count {
+          font-size: 13px;
+          line-height: 20px;
+          letter-spacing: 0;
+          color: #414D55;
+          font-weight: 400;
+        }
+        .d2-progress-count span {
+          font-weight: 700;
+        }
+        .d2-progress-label {
+          font-size: 12px;
+          font-weight: 500;
+          letter-spacing: 0;
+          color: #28B5E1;
+        }
+        .d2-progress-bar {
+        	width: 215px;
+        	height: 6px;
+        	border-radius: 2.5px;
+        	background: #E4EAF0;
+        }
+        .d2-progress-bar::before {
+            content: "";
+            width: var(--pr-w);
+            height: 100%;
+            border-radius: 2.5px;
+            background: var(--pr-cc);
+            display: block;
+        }
+        .d2-progress-bar-wrapper {
+            display: flex;
+            justify-content: space-between;
+        }
+        .d2-single-progress {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .d2-progress-container {
+            display: flex;
+            flex-direction: column;
+            gap: 17px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="d2-container">
+        <div class="d2-card">
+            <h2>Popular Colors</h2>
+
+            <div class="d2-progress-container">
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const progress = [
+            {
+                color: "Orange",
+                count: 648,
+                total: 751,
+                color_code: "#FF715B"
+            },
+            {
+                color: "Malachite",
+                count: 215,
+                total: 651,
+                color_code: "#34D1BF",
+            },
+            {
+                color: "Blue",
+                count: 84,
+                total: 120,
+                color_code: "#0496FF"
+            },
+            {
+                color: "Purple",
+                count: 846,
+                total: 804,
+                color_code: "#6665DD"
+            },
+            {
+                color: "Pink",
+                count: 458,
+                total: 901,
+                color_code: "#DE0D92"
+            },
+            {
+                color: "Green",
+                count: 215,
+                total: 651,
+                color_code: "#04E762"
+            }
+        ];
+        function renderProgress() {
+            const container = document.querySelector(".d2-progress-container");
+            progress.forEach(progress_ob => buildProgress(progress_ob));
+        }
+        function buildProgress(progress_ob) {
+            console.log(progress_ob);
+            const percentage = (progress_ob.count / progress_ob.total) * 215;
+            const template = `<div class="d2-single-progress" style="--pr-w: ${percentage}px; --pr-cc: ${progress_ob.color_code}">
+                     <div class="d2-progress-bar-wrapper">
+                         <p class="d2-progress-count"><span>${progress_ob.count}</span> of <span>${progress_ob.total}</span></p>
+                         <p class="d2-progress-label">${progress_ob.color}</p>
+                     </div>
+                     <div class="d2-progress-bar"></div>
+                 </div>`;
+            const container = document.querySelector(".d2-progress-container");
+            container.insertAdjacentHTML("beforeend", template);
+
+
+        }
+        renderProgress();
+    </script>
+</body>
+</html>
+

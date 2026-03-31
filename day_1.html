@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>day 1 shipping address form</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #aaa;
+            font-family: 'Roboto', sans-serif;
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 30px;
+        }
+        .inner {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .form-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            color: #414D55;
+            font-weight: 700;
+            line-height: 20px;
+            letter-spacing: 0.01px;
+        }
+        .form-fields {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+            gap: 14px 25px;
+        }
+        
+        .field-group {
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+        }
+        .form-fields label {
+            font-size: 12px;
+            line-height: 20px;
+            letter-spacing: 0px;
+            color: #696D6E;
+        }
+        .form-fields input:placeholder,
+        .form-fields input{
+            font-size: 14px;
+            line-height: 20px;
+            letter-spacing: 0px;
+            color: #90A1AC;
+        }
+        .form-fields input,
+        .form-fields textarea {
+            color: #333;
+            background: #F4F8FA;
+            border-radius: 8px;
+            border: 1px solid #D1E2EA;
+            padding: 6px 12px;
+        }
+        .form-fields textarea {
+            resize: none;
+            height: 70px;
+        }
+        .form-btns .btn {
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 20px;
+            letter-spacing: 0;
+            color: #27B4E0;
+            padding: 5px 14px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            cursor: pointer;
+        }
+        .form-btns .confirm-btn {
+            background: linear-gradient(0deg, #0496FF 0%, #28B5E0 100%);
+            color: #fff;
+        }
+        .form-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .form-btns {
+            display: flex;
+            gap: 12px;
+        }
+        .form-footer a {
+            font-size: 14px;
+            letter-spacing: 0px;
+            color: #28B5E1;
+            cursor: pointer;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="inner">
+            <h2 class="form-title">Shipping Address</h2>
+            <div class="form-fields">
+                <div class="field-group">
+                    <label for="name">First Name</label>
+                    <input type="text" id="name" name="name" placeholder="First Name">
+                </div>
+                <div class="field-group">
+                    <label for="name">Last Name</label>
+                    <input type="text" id="name" name="name" placeholder="Last Name">
+                </div>
+                <div class="field-group">
+                    <label for="name">Country</label>
+                    <input type="text" id="name" name="name" placeholder="Country">
+                </div>
+                <div class="field-group">
+                    <label for="name">City</label>
+                    <input type="text" id="name" name="name" placeholder="City">
+                </div>
+                <div class="field-group">
+                    <label for="name">Address</label>
+                    <textarea id="name" name="name" placeholder="Address"></textarea>
+                </div>
+                <div class="field-group">
+                    <label for="name">Phone</label>
+                    <input type="text" id="name" name="name" placeholder="Phone">
+                </div>
+            </div> <!-- form fields -->
+            <div class="form-footer">
+                <div class="form-btns">
+                    <button class="btn confirm-btn">Confirm</button>
+                    <button class="btn cancel-btn">Cancel</button>
+                </div>
+                <a href="#">Copy billing address</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

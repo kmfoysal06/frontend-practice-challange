@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Day 3 - News Card</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            min-height: 100dvh;
+            background: #292a2d;
+            font-family: "DM Sans";
+        }
+        .news-card {
+            background: #1f1f1f;
+        }
+        
+        .news-card {
+          padding: 18px 32px;
+          border-radius: 20px;
+          width: 480px;
+        }
+        .card-title {
+          color: #fff;
+          font-size: 25px;
+          line-height: normal;
+          letter-spacing: 0;
+        }
+        .card-heading {
+          display: flex;
+          align-items: center;
+          gap: 13px;
+          margin-bottom: 10px;
+        }
+        .news-card-body {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          padding-top: 15px;
+          border-top: 1.5px solid #3C4043;
+        }
+        .news-contents {
+          display: flex;
+          gap: 14px;
+        }
+        .news-title {
+          font-size: 23px;
+          color: #fff;
+          line-height: normal;
+          letter-spacing: 0;
+        }
+        .news-contents img {
+          width: 150px;
+          height: auto;
+          object-fit: cover;
+          border-radius: 20px;
+        }
+        .news-timeago {
+          color: #BDC1C6;
+          font-size: 13px;
+          line-height: normal;
+          letter-spacing: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="news-card">
+        <div class="card-heading">
+            <h2 class="card-title">Technology</h2>
+            <svg width="14" height="14">
+                <use href="#arrow-icon"></use>
+            </svg>
+        </div>
+        <div class="news-card-body">
+            <a class="news-contents">
+                <span class="news-title">Google adds generative AI threats to its bug bounty program</span>
+                <img class="news-image" src="assets/img/image-day-3.png" width="100" alt="card news image" />
+            </a>
+            <span class="news-timeago">6 hours ago</span>
+        </div>
+    </div>
+    <div style="display: none;">
+        <svg id="arrow-icon" width="9" height="15" viewBox="0 0 9 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8.07107 8.07112C8.46159 7.6806 8.46159 7.04743 8.07107 6.65691L1.70711 0.292946C1.31658 -0.0975785 0.683418 -0.0975785 0.292893 0.292946C-0.097631 0.68347 -0.097631 1.31664 0.292893 1.70716L5.94975 7.36401L0.292893 13.0209C-0.097631 13.4114 -0.097631 14.0446 0.292893 14.4351C0.683418 14.8256 1.31658 14.8256 1.70711 14.4351L8.07107 8.07112ZM6.36396 8.36401H7.36396V6.36401H6.36396V8.36401Z" fill="white"/>
+        </svg>
+    
+    </div>
+</body>
+</html>
+
